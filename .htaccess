@@ -1,0 +1,8 @@
+# Optional Apache rewrite.
+# Allows opening the app from repository root on Apache hosting.
+DirectoryIndex public/index.php index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^$ public/index.php [L]
+</IfModule>

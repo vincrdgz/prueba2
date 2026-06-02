@@ -1,0 +1,23 @@
+# Runtime database files
+/data/*.sqlite
+/data/*.sqlite3
+/data/*.db
+/data/*.db-journal
+/data/*.sqlite-journal
+
+# Local environment
+.env
+.env.local
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Build/archive outputs
+*.zip
